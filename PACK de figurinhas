@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Packs de Figurinhas</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Helvetica', Arial, sans-serif;
+    background: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: center;
+  }
+
+  .cover {
+    position: relative;
+  }
+
+  .cover img {
+    width: 100%;
+    display: block;
+  }
+
+  .cover-text {
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  }
+
+  h1 {
+    font-size: 26px;
+    color: #ff3b3b;
+    margin: 18px 0 10px;
+  }
+
+  p {
+    font-size: 16px;
+    margin: 0 20px 20px;
+    line-height: 1.5;
+  }
+
+  .stickers {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0 10px 20px;
+  }
+
+  .stickers img {
+    width: 90px;
+    height: 90px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  }
+
+  .package {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffecec;
+    padding: 12px 18px;
+    border-radius: 12px;
+    margin: 10px 20px;
+    font-weight: 600;
+    transition: transform 0.2s;
+  }
+
+  .package:hover {
+    transform: translateY(-2px);
+  }
+
+  .package button {
+    background: #ff3b3b;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+  }
+
+  .package button:hover {
+    background: #e02e2e;
+  }
+
+  footer {
+    font-size: 13px;
+    color: #777;
+    margin: 20px 0;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="cover">
+    <img src="https://via.placeholder.com/420x280.png?text=Pack+de+Figurinhas" alt="Pack de Figurinhas">
+    <div class="cover-text">🔥 Figurinhas Exclusivas 🔥</div>
+  </div>
+
+  <h1>Packs de Figurinhas</h1>
+  <p>Receba figurinhas divertidas e exclusivas para animar suas conversas no WhatsApp! Escolha seu pacote e clique em “Comprar Agora”.</p>
+
+  <div class="stickers">
+    <img src="https://via.placeholder.com/90.png?text=1" alt="Figurinha 1">
+    <img src="https://via.placeholder.com/90.png?text=2" alt="Figurinha 2">
+    <img src="https://via.placeholder.com/90.png?text=3" alt="Figurinha 3">
+    <img src="https://via.placeholder.com/90.png?text=4" alt="Figurinha 4">
+  </div>
+
+  <div class="package">
+    <span>100 figurinhas - R$9,90</span>
+    <button onclick="window.location.href='https://pay.cakto.com.br/ibuo9ue'">Comprar</button>
+  </div>
+
+  <div class="package">
+    <span>200 figurinhas - R$16,90</span>
+    <button onclick="window.location.href='https://pay.cakto.com.br/ibuo9ue'">Comprar</button>
+  </div>
+
+  <div class="package">
+    <span>500 figurinhas - R$19,90</span>
+    <button onclick="window.location.href='https://pay.cakto.com.br/ibuo9ue'">Comprar</button>
+  </div>
+
+  <footer>Entrega imediata após a compra | Garantia de satisfação</footer>
+</div>
+</body>
+</html>
